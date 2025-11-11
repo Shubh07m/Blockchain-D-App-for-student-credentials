@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* --- Global Styles & Variables --- */
+:root {
+  --primary-purple: #6D28D9;
+  --primary-blue: #3B82F6;
+  --dark-text: #1F2937;
+  --body-text: #4B5563;
+  --border-light: #E5E7EB;
+  --background-white: #FFFFFF;
+  --background-light: #F9FAFB;
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+  --border-radius-md: 0.5rem;
+  --border-radius-lg: 0.75rem;
+}
+
